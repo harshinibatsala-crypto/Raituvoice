@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep keyword diagnosis and all translated crop advisories in a browser-safe pure module; this makes the core guidance independent of keys, services, and a database.
+- Keep speech recognition and synthesis inside a dedicated React hook with browser APIs called only in effects or event handlers; this preserves SSR and centralizes speech cleanup.
+- Use the home route for the complete crop-question workflow and global semantic CSS tokens for presentation; this keeps navigation simple on farmers’ phones.
